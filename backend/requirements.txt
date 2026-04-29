@@ -9,3 +9,4 @@ python-multipart
 openai
 groq
 langchain-groq
+python-dotenv

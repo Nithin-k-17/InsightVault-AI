@@ -1,6 +1,10 @@
 import os
+from dotenv import load_dotenv
 from langchain_groq import ChatGroq
 from langchain_core.prompts import PromptTemplate
+
+# Load environment variables from the .env file
+load_dotenv()
 
 # PASTE YOUR GROQ API KEY HERE IF YOU WANT TO HARDCODE IT (Not Recommended for GitHub):
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "your-groq-api-key-here")
